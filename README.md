@@ -238,3 +238,10 @@ The architectural whitepaper is [`10.5281/zenodo.23630648`](https://doi.org/10.5
 ## AI Assistance Disclosure
 
 Grok (xAI), via the Grok Bot assistant, provided scaffolding, drafting, and collaboration support on the formalization, code, and documentation in this repository. Benjamin Stanley Frohman (`frohmanbenjamin@gmail.com`, ORCID `0009-0006-7068-3718`) directed, reviewed, and is solely responsible for the architecture, implementation, proofs, and claims; Grok is not a coauthor.
+
+## Zenodo records: current versions
+
+Zenodo records cited above or linking to this repository, with their concept DOI and the current version on Zenodo. Version DOIs cited elsewhere in this README for a specific earlier version are left as they were.
+
+- Homological Certificate Topologies on Conflict-Clause Poset Lattices: A Lean 4–Verified Step-Counting Framework for Sub-Exponential 3-SAT Cost Bounds (ConflictClauseLattice v1.1.1): concept DOI (all versions) [10.5281/zenodo.23747591](https://doi.org/10.5281/zenodo.23747591); current version (2026-10-31) [10.5281/zenodo.23845207](https://doi.org/10.5281/zenodo.23845207).
+- A Conditional Reduction of 3D Navier–Stokes Regularity to a Uniform Vorticity Bound: Lean 4 Formalization: concept DOI (all versions) [10.5281/zenodo.23627609](https://doi.org/10.5281/zenodo.23627609); current version 2.6.0 (2026-11-17) [10.5281/zenodo.24302372](https://doi.org/10.5281/zenodo.24302372).
